@@ -1,0 +1,6 @@
+{
+  "feedUrl": "advertising/adverts.json",
+  "appId": "customer-appointment-booking-tracker",
+  "group": "business",
+  "refreshMinutes": 30
+}

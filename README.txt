@@ -9,3 +9,5 @@ DEMO: Only loads when customer, service, booking and waiting-list registers are 
 DATA: Local browser storage only. No automatic multi-device sync. Keep regular JSON backups. The integrity checker reports problems but never edits data.
 
 INSTALL: Publish over HTTPS, open once online, then Chrome menu > Install app / Add to Home screen.
+
+Advertising: use Universal Advertising Manager to replace advertising/adverts.json and advertising/images/ files. App ID: customer-appointment-booking-tracker; group: business. Default rotation: 8 seconds.
